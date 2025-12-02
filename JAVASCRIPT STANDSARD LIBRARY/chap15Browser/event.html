@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><!-- root elmement  -->
+<head> <!-- where title ,scriots ans styles can go  -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>   /* A CSS stylesheet for the clock */
+      #mybutton{  /* styles apply to element  with id clock */
+        font: bold 24px sans-serif;
+        background: #ddf;
+        padding: 15px;    /* Surround it with some space */
+        border: solid black 2px;
+        border-radius: 10px;
+      }
+    </style>
+</head> 
+<body> <!-- holds the content of the document  -->
+    
+    <button id="mybutton"> Click me </body>
+    <script>
+        let b = document.querySelector("#mybutton");
+        b.onclick = function(){
+            console.log("Thanks for clicking me!")
+        };
+        b.addEventListener("click", () => {
+            console.log("Thanks again!");
+        });
+    </script>
+</body>
+</html>
+<!--Emmbedde javascript code inline in the document  -->

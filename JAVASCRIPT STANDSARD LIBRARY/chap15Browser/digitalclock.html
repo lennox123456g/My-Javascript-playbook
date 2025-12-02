@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><!-- root elmement  -->
+<head> <!-- where title ,scriots ans styles can go  -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dgital Clock</title>
+    <style>   /* A CSS stylesheet for the clock */
+      #clock{  /* styles apply to element  with id clock */
+        font: bold 24px sans-serif;
+        background: #ddf;
+        padding: 15px;    /* Surround it with some space */
+        border: solid black 2px;
+        border-radius: 10px;
+      }
+    </style>
+</head> 
+<body> <!-- holds the content of the document  -->
+    <h1>Digital clock </h1>
+    <span id="clock"></span> <!-- We will insert the time into this element. -->
+    <script>
+    // Defining the function to display the current time  -->
+    function displayTime(){
+        let clock = document.querySelector("#clock");//Get an element with an id clock
+        let now= new Date();//Get current time using the date constructor
+        clock.textContent = now.toLocaleTimeString()//Display time in the clock
+    }
+    displayTime()  //Disply Time right away
+    setInterval(displayTime,1000) // And then update it every second.
+    </script>
+</body>
+</html>
+<!--Emmbedde javascript code inline in the document  -->

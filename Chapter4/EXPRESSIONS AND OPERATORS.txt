@@ -1,0 +1,37 @@
+An expression is phrase of javescript that can be evaluated to to produce a value
+variables,constants,etc are simple sexpressions
+opeators brong together values to create a new value e.g + ,*,etc
+
+lierals are constant values that are directly embedded in a progam
+
+Primary Expressions
+Primary expressions also known as simple expression include literals(string,number and regexpressions)
+false,null ,true and this(evaluates to the current object)
+
+
+i    //EValuates to the value of the varible i
+sum  //Evaluates to thev value of the variable sum
+undefined   //THe value of the "undefined" proprty of the global object
+
+Object and Array Initializers
+[1+2,3+4]  // A 2-element array.  First element is 3, second is 7
+
+ let matrix = [[1,2,3], [4,5,6], [7,8,9]];
+let sparseArray = [1,,,,5];   .has five elements
+
+ let rectangle = {
+ upperLeft: { x: 2, y: 2 },
+ lowerRight: { x: 4, y: 5 }
+ };
+
+
+ //ACCESSING OBject property or array ele,emt 
+ we use a dot notation or square brackets
+ expresion.identifier  //expression specifies the object name  and identifier is name of the desired property
+ expression [expression]  ..specifies name of desired property or index of an array element 
+
+ If the property name includes
+ spaces or punctuation characters, or when it is a number (for arrays),
+ you must use the square bracket notation. Square brackets are also used
+ when the property name is not static but is itself the result of a
+ computation 
